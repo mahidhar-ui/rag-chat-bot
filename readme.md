@@ -184,4 +184,5 @@ Free tier has 512MB RAM — sufficient for this app
 To keep it always awake, upgrade to Render's paid tier or use an uptime monitor like https://uptimerobot.com to ping it every 10 minutes
 
 
-SUCCESSFULLY BUILD LIVE CHATBOT:https://rag-chat-bot-ij38.onrender.com/
+SUCCESSFULLY BUILD LIVE CHATBOT:https:https://rag-chat-bot-1-nhjt.onrender.com/
+
