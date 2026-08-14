@@ -182,3 +182,6 @@ Notes on the free Render tier
 The app spins down after 15 minutes of inactivity — the first request after idle takes ~30 seconds to wake up
 Free tier has 512MB RAM — sufficient for this app
 To keep it always awake, upgrade to Render's paid tier or use an uptime monitor like https://uptimerobot.com to ping it every 10 minutes
+
+
+SUCCESSFULLY BUILD LIVE CHATBOT:https://rag-chat-bot-ij38.onrender.com/
